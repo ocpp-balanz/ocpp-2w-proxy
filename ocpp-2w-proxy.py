@@ -259,7 +259,7 @@ async def on_connect(websocket: websockets.asyncio.server.ServerConnection):
     except Exception as e:
         logger.error(f'{charger_id} Error creating OCPP2WProxy: {e}')
     finally:
-        logger.info("f{charger_id} closed/done")
+        logger.info(f"{charger_id} closed/done")
 
 
 # Main. Decode arguments, setup handler
